@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub *)",
+      "Bash(dart --version)",
+      "Bash(flutter --version)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter clean *)",
+      "Bash(pod install *)",
+      "Bash(flutter devices *)",
+      "Bash(flutter build *)",
+      "Bash(xcrun simctl *)",
+      "Bash(python3 -c \"import subprocess; print\\('python3 ok'\\)\")",
+      "Bash(osascript -e ' *)",
+      "Bash(brew install *)",
+      "Bash(cliclick --version)",
+      "Bash(cliclick)",
+      "Bash(python3 -)",
+      "Bash(python3 -c ' *)",
+      "Bash(screencapture -l 0 /tmp/test_cap.png)",
+      "Bash(osascript -e 'tell application \"System Events\" to get name of every process whose background only is false')",
+      "Bash(screencapture -x /tmp/desktop.png)",
+      "Bash(osascript -e 'tell application \"Simulator\" to activate')",
+      "Bash(/opt/homebrew/bin/cliclick c:286,501)",
+      "Bash(cat)",
+      "Bash(swift /tmp/tap_sim.swift)",
+      "Bash(swift /tmp/tap2.swift)",
+      "Bash(pip3 show *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(timeout 3 swift /tmp/drive_app.swift)",
+      "Bash(flutter test *)"
+    ]
+  }
+}
